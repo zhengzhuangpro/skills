@@ -11,6 +11,7 @@
 | news-to-x-post | 把外部新闻素材提炼成 X 发布稿 |
 | humanize-article | 文章去 AI 味，发文前与项目代码对账 |
 | git-commit-convention | Git 提交规范：7 类 type、冒号后空格、单人提交无 AI 署名 |
+| [herdr-agent](skills/herdr-agent/) | 用 Herdr 分屏启动可见子 Agent，跟踪任务并验收结果 |
 
 ## 怎么安装
 
